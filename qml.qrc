@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/qml/FigmaComponent/Myimages">
+        <file>Myimages/blankImage.png</file>
+    </qresource>
+</RCC>

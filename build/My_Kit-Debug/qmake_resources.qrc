@@ -1,0 +1,15 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/CuttorComponent">
+<file alias="main.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/main.qml</file>
+<file alias="BottomArea.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/BottomArea.qml</file>
+<file alias="CustomButton.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/CustomButton.qml</file>
+<file alias="CustomRectangle.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/CustomRectangle.qml</file>
+<file alias="CustomSpinIncrimentButton.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/CustomSpinIncrimentButton.qml</file>
+<file alias="FigmaComponent.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/FigmaComponent.qml</file>
+<file alias="LabelArea.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/LabelArea.qml</file>
+<file alias="MenuArea.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/MenuArea.qml</file>
+<file alias="NumPad.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/NumPad.qml</file>
+<file alias="NumberButton.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/NumberButton.qml</file>
+<file alias="ToolTextRectangle.qml">/Users/nandu/qt_introduction/Qml/CuttorComponent/ToolTextRectangle.qml</file>
+</qresource>
+</RCC>
